@@ -84,9 +84,6 @@ const Footer = () => (
 
     <StyledCredit tabindex="-1">
       <div>Built by Maher Mohamad</div>
-      <a href="https://brittanychiang.com">
-        <div>Design based on v4 by Brittany Chiang</div>
-      </a>
     </StyledCredit>
   </StyledFooter>
 );

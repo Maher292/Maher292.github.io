@@ -138,15 +138,14 @@ const About = () => {
           <div>
             <p>
               Hello! My name is Maher and I’m a full stack developer based in Damascus, working
-              remotely with companies in the UAE. I’ve been building software since 2021: small
-              apps as a freelancer first, then a year-long management system for an institute in
-              Saudi Arabia.
+              remotely with companies in the UAE. I’ve been building software since 2021: small apps
+              as a freelancer first, then a year-long management system for an institute in Saudi
+              Arabia.
             </p>
 
             <p>
-              After that I spent a year and a half at{' '}
-              <a href="https://www.spinners.ae/">Spinners Creative Agency</a> in Dubai, building the
-              admin and CRM side of <a href="https://www.havebreak.cc/">HaveBreak</a>, a social
+              After that I spent a year and a half at Spinners Creative Agency in Dubai, building
+              the admin and CRM side of <a href="https://www.havebreak.cc/">HaveBreak</a>, a social
               travel platform, and delivering backend work for{' '}
               <a href="https://rightjet.com/">RightJet</a>, a private aviation company.
             </p>
