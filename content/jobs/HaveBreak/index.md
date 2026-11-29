@@ -3,7 +3,7 @@ date: '2024-11-01'
 title: 'Full Stack Developer'
 company: 'HaveBreak'
 location: 'Dubai, UAE (remote)'
-range: 'November 2024 - April 2026 · through Spinners Creative Agency'
+range: 'November 2024 - April 2026'
 url: 'https://www.havebreak.cc/'
 ---
 

@@ -3,7 +3,7 @@ date: '2024-08-01'
 title: 'Backend Developer'
 company: 'RightJet'
 location: 'Dubai, UAE (remote)'
-range: 'August 2024 - April 2026 · through Spinners Creative Agency'
+range: 'August 2024 - April 2026'
 url: 'https://rightjet.com/'
 ---
 
